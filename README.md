@@ -103,14 +103,14 @@ Les fichiers `.md` contiennent des blocs de code Mermaid : ils sont rendus nativ
 
 ## 📖 Glossaire
 
-| Terme | Signification |
-|---|---|
-| AODE | Autorité Organisatrice de la Distribution d'Électricité |
-| GRD-E | Gestionnaire de Réseau de Distribution Électrique |
-| Appui commun | Support (poteau) ouvert au partage entre opérateurs |
-| Traverse / Bef | Équipement porteur installé sur le support |
+| Terme              | Signification                                                |
+| ------------------ | ------------------------------------------------------------ |
+| AODE               | Autorité Organisatrice de la Distribution d'Électricité      |
+| GRD-E              | Gestionnaire de Réseau de Distribution Électrique            |
+| Appui commun       | Support (poteau) ouvert au partage entre opérateurs          |
+| Traverse             | Équipement porteur installé sur le support                   |
 | Droit d'occupation | Convention autorisant l'occupation d'appuis par un opérateur |
-| PK / FK / UK | Clé primaire / clé étrangère / clé unique |
+| PK / FK / UK       | Clé primaire / clé étrangère / clé unique                    |
 
 ## 📮 Contact
 
